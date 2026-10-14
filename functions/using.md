@@ -7,7 +7,7 @@ The Defer instance SHALL be unset after execution.
 ***
 
 * Full name: `using`
-* Defined in: `src/functions.php`
+* Defined in: `functions.php`
 
 ## Parameters
 

@@ -6,7 +6,7 @@ This function MUST return a DeferInterface implementation. If a callback is prov
 ***
 
 * Full name: `defer`
-* Defined in: `src/functions.php`
+* Defined in: `functions.php`
 
 ## Parameters
 

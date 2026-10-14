@@ -6,7 +6,7 @@ This function MUST create a Defer instance, pass it to the callback, and unset i
 ***
 
 * Full name: `scope`
-* Defined in: `src/functions.php`
+* Defined in: `functions.php`
 
 ## Parameters
 
